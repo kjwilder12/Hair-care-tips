@@ -1,0 +1,47 @@
+hair_info = {
+    "1a": "Type 1A hair is straight and fine. It tends to be oily, so it's best to wash it every other day with a gentle shampoo. Using lightweight conditioners will help avoid weighing down the hair.",
+    "1b": "Type 1B hair is straight and medium-textured. It's relatively easy to manage and can be washed every few days with a mild shampoo. Using a light conditioner can add moisture without weighing down the hair.",
+    "1c": "Type 1C hair is straight and coarse. It tends to be thick and can handle less frequent washing, about once a week with a moisturizing shampoo. Using a rich conditioner helps keep the hair hydrated.",
+    "2a": "Type 2A hair has loose waves. It's best to wash it every few days with a gentle shampoo and follow up with a lightweight conditioner. Using a leave-in conditioner can help enhance waves.",
+    "2b": "Type 2B hair has defined waves. It's best to wash it every few days with a moisturizing shampoo and follow up with a conditioner formulated for wavy hair. Using styling products like mousse or gel can help define waves.",
+    "2c": "Type 2C hair has strong waves. It's best to wash it every few days with a sulfate-free shampoo and follow up with a conditioner designed for curly hair. Deep conditioning treatments help maintain moisture and definition.",
+    "3a": "Type 3A hair has loose curls. It's best to wash it every few days with a mild shampoo and follow up with a lightweight conditioner. Using a leave-in conditioner helps maintain moisture and definition.",
+    "3b": "Type 3B hair has springy curls. It's best to wash it every few days with a moisturizing shampoo and follow up with a conditioner formulated for curly hair. Using styling products like gels or creams can help define curls.",
+    "3c": "Type 3C hair has tight curls. It's best to wash it every few days with a sulfate-free shampoo and follow up with a rich conditioner. Deep conditioning treatments and regular moisturizing are important for this hair type.",
+    "4a": "Type 4A hair has a coily texture. It's best to wash it once a week with sulfate-free shampoo and follow up with a moisturizing conditioner. Deep conditioning treatments are also beneficial for this hair type.",
+    "4b": "Type 4B hair has a coily texture. Gentle cleansing with sulfate-free shampoos is recommended. It's best to wash it once a week and follow up with a moisturizing conditioner. Regular deep conditioning helps maintain moisture.",
+    "4c": "Type 4C hair has a tightly coiled texture. It's best to wash it once a week or as needed with a gentle shampoo and follow up with a thick, creamy conditioner. Deep conditioning treatments and regular moisturizing are crucial for this hair type.",
+    "4d": "Type 4D hair has a densely packed coil pattern. It's best to wash it once a week or as needed with a moisturizing shampoo and follow up with a thick, creamy conditioner. Regular deep conditioning and moisture retention techniques are essential.",
+}
+
+additional_links = {
+    "1a": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "1b": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "1c": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "2a": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "2b": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "2c": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "3a": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "3b": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "3c": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "4a": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "4b": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "4c": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/",
+    "4d": "https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair/"
+}
+
+def get_hair_info():
+    print("Hello, Enter your hair type below for tips on hair care")
+    while True:
+        hair_type = input("Enter your hair type (ex., 4b), or type 'exit' to quit: ").lower()
+        if hair_type == 'exit':
+            break
+        elif hair_type in hair_info:
+            print(hair_info[hair_type])
+            print("For more information, visit:", additional_links.get(hair_type, "No additional information available"))
+        else:
+            print("Sorry, information for that hair type is not available.")
+            print("For general hair care tips, visit: https://www.goodhousekeeping.com/beauty/hair/a28494129/healthy-hair")
+
+get_hair_info()
+
